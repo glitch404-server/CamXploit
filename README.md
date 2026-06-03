@@ -1,28 +1,4 @@
-<h4 align="center"> If you find this GitHub repo useful, please consider giving it a star! ⭐️ </h4> 
-<p align="center">
-    <a href="https://spyboy.in/twitter">
-      <img src="https://img.shields.io/badge/-TWITTER-black?logo=twitter&style=for-the-badge">
-    </a>
-    &nbsp;
-    <a href="https://spyboy.in/">
-      <img src="https://img.shields.io/badge/-spyboy.in-black?logo=google&style=for-the-badge">
-    </a>
-    &nbsp;
-    <a href="https://spyboy.blog/">
-      <img src="https://img.shields.io/badge/-spyboy.blog-black?logo=wordpress&style=for-the-badge">
-    </a>
-    &nbsp;
-    <a href="https://spyboy.in/Discord">
-      <img src="https://img.shields.io/badge/-Discord-black?logo=discord&style=for-the-badge">
-    </a>
-  
-</p>
-
-<p align="center">
-  <img width="20%" src="https://github.com/spyboy-productions/CamXploit/blob/main/CCTV recon.jpg" />
-</p>
-
-
+<h4 align="center"> تحياتي GLTICH ⭐️ </h4> 
 
 CamXploit is a security reconnaissance tool designed to help researchers and defenders assess whether an IP address is hosting a **potentially exposed IP camera or CCTV service**.
 
@@ -36,7 +12,7 @@ CamXploit is intended for **security research, awareness, and authorized testing
 
 ### ☁️ Run It Instantly on Google Colab (No Installation Needed)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/spyboy-productions/CamXploit/blob/main/CamXploit.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)]
 
 ---
 
@@ -95,7 +71,7 @@ CamXploit is intended for **security research, awareness, and authorized testing
 
 ### **1️⃣ Clone the Repository**  
 ```bash
-git clone https://github.com/spyboy-productions/CamXploit.git
+git clone https://github.com/glitch404-server/CamXploit.git
 ```
 ```
 cd CamXploit
@@ -158,7 +134,7 @@ Enter the **public IP address** (or `IP:PORT` format) of the target device when 
 
 ## 📸 **Example Output**  
 
-<img width="100%" align="centre" src="https://github.com/spyboy-productions/CamXploit/blob/main/demo.png" />
+<img width="100%" align="centre" src="https://github.com/glitch404-server/CamXploit/blob/main/demo.png" />
 
 ---
 
@@ -179,4 +155,4 @@ Enter the **public IP address** (or `IP:PORT` format) of the target device when 
 ## 🙌 **Contributions**  
 Feel free to submit issues, suggestions, or pull requests!  
 
-<h4 align="center"> If you find this GitHub repo useful, please consider giving it a star! ⭐️ </h4> 
+<h4 align="center"> تحياتي GLTICH ⭐️ </h4> 
